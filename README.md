@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Jonas Pearson
 
-<!--
-**Jonaspear/Jonaspear** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS transfer at SNHU → transferring to CSUN Fall 2026 · Data Science minor · Working towards MSc in AI/ML in the UK
 
-Here are some ideas to get you started:
+![Python](https://img.shields.io/badge/Python-learning-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-beginner-007396?style=flat&logo=java&logoColor=white)
+![ML](https://img.shields.io/badge/Machine%20Learning-exploring-blueviolet?style=flat)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I'm working On
+
+Building my foundations in Python and mathematics for ML. Starting linear algebra notebook series in May - each topics gets its own Jupyter notebooks with a NumPy implementation and plain-English explanation.
+
+### Where I'm Headed
+
+Incoming CS + Data Science minor student at CSUN (Fall 2026). Interested in AI engineering, machine learning research, and the intersection of AI with quantitative finance. Long term goal: MSc in AI/ML at a UK University.
+
+**Currently learning:**
+
+Python · NumPy · Jupyter · Linear algebra for ML · GIT & version control
+
+**Interests:**
+
+AI & deep learning · Quantitative finance · Data Science & research
+
+📍 Los Angeles, CA · Open to research opportunities at CSUN starting Fall 2026
